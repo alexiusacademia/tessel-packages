@@ -330,6 +330,7 @@ def page(title, description, body, path, depth):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{up}styles.css">
+  <script src="https://stats.syncster.dev/hit.js" defer></script>
 </head>
 <body>
 <header class="top">
@@ -353,6 +354,7 @@ def page(title, description, body, path, depth):
       <a href="{GUIDE}">Libraries guide</a>
       <a href="https://tessel-lang.syncster.dev">Tessel</a>
     </nav>
+    <span class="views">Page views are counted on stats.syncster.dev: no cookie is set and your address isn't kept, and nothing is sent when your browser asks not to be tracked.</span>
   </div>
 </footer>
 <script src="{up}site.js"></script>

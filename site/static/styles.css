@@ -192,6 +192,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: cent
 footer nav { display: flex; flex-wrap: wrap; gap: 20px; margin-left: auto; }
 footer a { color: var(--muted); }
 footer a:hover { color: var(--ink); }
+footer .views { flex-basis: 100%; font-size: 13px; }
 
 @media (max-width: 900px) {
   .hero { padding-top: 44px; }
