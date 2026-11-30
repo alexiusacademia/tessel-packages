@@ -1,0 +1,8 @@
+name = "web"
+version = "0.3.1"
+description = "Web servers: routes, middleware, sessions, passwords, static files, HTML templates, streaming, WebSockets and worker threads"
+license = "MIT"
+repository = "https://github.com/alexiusacademia/web"
+tag = "v0.3.1"
+commit = "d2bbaa66cc0b40f55951fc2509dedc7fc5aa6e6a"
+checksum = "sha256:c1ae32b27cc2171213d875209fe237c5595b0ad086ede0f227863619715bc4ec"
