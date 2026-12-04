@@ -1,0 +1,8 @@
+name = "stats"
+version = "0.1.1"
+description = "Descriptive statistics, probability distributions, regression, hypothesis tests and flood frequency analysis, including Bulletin 17B"
+license = "MIT"
+repository = "https://github.com/alexiusacademia/stats"
+tag = "v0.1.1"
+commit = "a56b02ac9efdd0506b59386f4dd886f552ce4926"
+checksum = "sha256:a6b9c2d9261342a2c70ee65cadd311b63071c96911383edf964767d4d8560eb8"
