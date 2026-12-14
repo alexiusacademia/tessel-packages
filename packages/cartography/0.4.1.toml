@@ -1,0 +1,12 @@
+name = "cartography"
+version = "0.4.1"
+description = "Maps for Canvas views: vector layers with styles, labels and legends, basemap tiles, rasters with color ramps and hillshade, GeoJSON, Shapefile, KML, GPX, CSV, WKT and GeoPackage, in any coordinate system"
+license = "MIT"
+repository = "https://github.com/alexiusacademia/cartography"
+tag = "v0.4.1"
+commit = "ccb90a8508df9a8c62956c6995ea368a2c201559"
+checksum = "sha256:2c81c13f4408ec4070778b648fc371a5b03e74c2a83ab2ba4e4c79d685d0d53a"
+
+[dependencies]
+geodesy = "0.2"
+viewport = "0.1"
