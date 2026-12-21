@@ -1,0 +1,8 @@
+name = "webview"
+version = "0.1.0"
+description = "Two-way calls between an app and the page in its WebView: the page calls Tessel and gets an answer, the app calls the page's functions and sends it events"
+license = "MIT"
+repository = "https://github.com/alexiusacademia/webview"
+tag = "v0.1.0"
+commit = "7d90440de41263d01ae6a052815668a5d89cedb1"
+checksum = "sha256:9cacbdd2e83aaa28f73be64c3a602b0657a8fe743aefd0af90548b326f7de622"
